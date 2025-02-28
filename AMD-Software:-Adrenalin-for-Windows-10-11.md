@@ -1,5 +1,3 @@
-# AMD Software: Adrenalin for Windows 10/11
-
 ## Overview
 This repository provides automated updates for AMD Radeon™ Series Graphics and Ryzen™ Chipsets drivers for Windows 10 and 11. It is not an official AMD repository, but it extracts and hosts the official drivers directly from AMD's Drivers and Support website.
 
