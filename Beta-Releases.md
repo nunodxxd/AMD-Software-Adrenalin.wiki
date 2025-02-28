@@ -1,0 +1,3 @@
+AMD occasionally releases updates that are not WHQL Recommended, meaning they are still in a testing phase. These versions will be published as pre-releases on GitHub, allowing users to try them out before an official stable release.
+
+Only when a version is officially marked as WHQL Recommended, the latest stable release will be updated accordingly. This ensures that the main release remains aligned with WHQL-certified versions while still providing access to beta versions for testing.
